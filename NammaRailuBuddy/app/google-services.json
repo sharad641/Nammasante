@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "131773244012",
+    "project_id": "nammarailu-d8a2f",
+    "storage_bucket": "nammarailu-d8a2f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:131773244012:android:0ee568f0adc13968ef6e49",
+        "android_client_info": {
+          "package_name": "com.example.namma_railubuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDN1H9kZTaMNjvKy_Qka5ohNTrU4__8DP0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

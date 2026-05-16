@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_dairy_mode"
+        android:title="Milk Dairy Mode"
+        app:showAsAction="ifRoom"
+        android:icon="@android:drawable/ic_menu_agenda" />
+    <item
+        android:id="@+id/action_summary"
+        android:title="Daily Summary"
+        app:showAsAction="ifRoom"
+        android:icon="@android:drawable/ic_menu_today" />
+    <item
+        android:id="@+id/action_export"
+        android:title="@string/export_data"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_logout"
+        android:title="Logout"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Namma Santhe Ledger</string>
+    <string name="you_will_get">YOU WILL GET</string>
+    <string name="you_will_give">YOU WILL GIVE</string>
+    <string name="settled">SETTLED</string>
+    <string name="total_balance">Total Balance</string>
+    <string name="search_customer">Search customer...</string>
+    <string name="no_customers_found">No customers found</string>
+    <string name="add_customer">Add Customer</string>
+    <string name="save_customer">SAVE CUSTOMER</string>
+    <string name="amount_rs">Amount (₹)</string>
+    <string name="notes_optional">Notes / Description (Optional)</string>
+    <string name="save_transaction">SAVE TRANSACTION</string>
+    <string name="date">Date</string>
+    <string name="you_gave">YOU GAVE</string>
+    <string name="you_got">YOU GOT</string>
+    <string name="more">More</string>
+    <string name="settings">SETTINGS</string>
+    <string name="backup_restore">Backup &amp; Restore</string>
+    <string name="app_language">App Language</string>
+    <string name="english">English</string>
+    <string name="support">SUPPORT</string>
+    <string name="about_app">About App</string>
+    <string name="share_app">Share App</string>
+    <string name="version">Version 1.0.0</string>
+    <string name="dairy_ledger_manager">Dairy &amp; Ledger Manager</string>
+</resources>

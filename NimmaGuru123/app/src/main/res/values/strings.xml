@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Nimma Guru</string>
+    <string name="hero_title">Learn From Local Gurus</string>
+    <string name="hero_subtitle">Community mentorship platform for Karnataka students.</string>
+    <string name="features">Features</string>
+    <string name="free_learning">Free Learning</string>
+    <string name="free_learning_desc">Access mentorship for free</string>
+    <string name="local_mentors">Local Mentors</string>
+    <string name="local_mentors_desc">Connect with nearby mentors</string>
+    <string name="multilingual">Multilingual</string>
+    <string name="multilingual_desc">Kannada &amp; English support</string>
+    <string name="skill_growth">Skill Growth</string>
+    <string name="skill_growth_desc">Technology, Arts, Sports &amp; more</string>
+
+    <string name="become_guru">Become a Guru</string>
+    <string name="register_as_mentor">Register as a Mentor</string>
+    <string name="full_name">Full Name</string>
+    <string name="subject_expertise">Subject / Expertise</string>
+    <string name="village_city">Village / City</string>
+    <string name="experience_years">Experience (e.g., 5 Years)</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="category">Category</string>
+    <string name="submit_registration">Submit Registration</string>
+    <string name="registration_success">Registration submitted! Waiting for admin approval.</string>
+
+    <string name="mentors">Mentors</string>
+    <string name="search_mentors">Search mentors by name, subject, or village…</string>
+    <string name="no_mentors_found">No mentors found matching your search.</string>
+
+    <string name="admin_dashboard">Admin Dashboard</string>
+    <string name="pending_requests">Pending Requests</string>
+    <string name="approved_mentors">Approved Mentors</string>
+    <string name="approve">Approve</string>
+    <string name="delete">Delete</string>
+
+    <string name="appreciation_wall">Appreciation Wall</string>
+    <string name="write_appreciation">Write Appreciation</string>
+    <string name="sender_name">Your Name</string>
+    <string name="mentor_name">Mentor Name</string>
+    <string name="message">Message</string>
+    <string name="post">Post</string>
+    <string name="empty_appreciations">Be the first to appreciate a guru!</string>
+</resources>

@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Train Head Shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,35 L74,35 C79,35 82,38 82,43 L82,65 C82,70 79,73 74,73 L34,73 C29,73 26,70 26,65 L26,43 C26,38 29,35 34,35 Z" />
+    <!-- Windshield -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M30,40 L78,40 L78,52 L30,52 Z" />
+    <!-- Lights -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M35,62 A3,3 0 1,1 41,62 A3,3 0 1,1 35,62 M67,62 A3,3 0 1,1 73,62 A3,3 0 1,1 67,62" />
+    <!-- Grill -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M45,58 L63,58 L63,60 L45,60 Z M45,63 L63,63 L63,65 L45,65 Z" />
+</vector>

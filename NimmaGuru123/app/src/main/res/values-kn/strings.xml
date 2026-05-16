@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">ನಿಮ್ಮ ಗುರು</string>
+    <string name="hero_title">ಸ್ಥಳೀಯ ಗುರುಗಳಿಂದ ಕಲಿಯಿರಿ</string>
+    <string name="hero_subtitle">ಕರ್ನಾಟಕದ ವಿದ್ಯಾರ್ಥಿಗಳಿಗೆ ಸಮುದಾಯ ಮಾರ್ಗದರ್ಶನ ವೇದಿಕೆ.</string>
+    <string name="features">ವೈಶಿಷ್ಟ್ಯಗಳು</string>
+    <string name="free_learning">ಉಚಿತ ಕಲಿಕೆ</string>
+    <string name="free_learning_desc">ಉಚಿತವಾಗಿ ಮಾರ್ಗದರ್ಶನ ಪಡೆಯಿರಿ</string>
+    <string name="local_mentors">ಸ್ಥಳೀಯ ಮಾರ್ಗದರ್ಶಕರು</string>
+    <string name="local_mentors_desc">ಹತ್ತಿರದ ಮಾರ್ಗದರ್ಶಕರೊಂದಿಗೆ ಸಂಪರ್ಕ ಸಾಧಿಸಿ</string>
+    <string name="multilingual">ಬಹುಭಾಷೆ</string>
+    <string name="multilingual_desc">ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಬೆಂಬಲ</string>
+    <string name="skill_growth">ಕೌಶಲ್ಯ ಬೆಳವಣಿಗೆ</string>
+    <string name="skill_growth_desc">ತಂತ್ರಜ್ಞಾನ, ಕಲೆ, ಕ್ರೀಡೆ ಮತ್ತು ಇನ್ನಷ್ಟು</string>
+
+    <string name="become_guru">ಗುರುವಾಗಿ</string>
+    <string name="register_as_mentor">ಮಾರ್ಗದರ್ಶಕರಾಗಿ ನೋಂದಾಯಿಸಿ</string>
+    <string name="full_name">ಪೂರ್ಣ ಹೆಸರು</string>
+    <string name="subject_expertise">ವಿಷಯ / ಪರಿಣತಿ</string>
+    <string name="village_city">ಗ್ರಾಮ / ನಗರ</string>
+    <string name="experience_years">ಅನುಭವ (ಉದಾ: 5 ವರ್ಷಗಳು)</string>
+    <string name="phone_number">ಫೋನ್ ಸಂಖ್ಯೆ</string>
+    <string name="category">ವರ್ಗ</string>
+    <string name="submit_registration">ನೋಂದಣಿ ಸಲ್ಲಿಸಿ</string>
+    <string name="registration_success">ನೋಂದಣಿ ಸಲ್ಲಿಸಲಾಗಿದೆ! ನಿರ್ವಾಹಕರ ಅನುಮೋದನೆಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ.</string>
+
+    <string name="mentors">ಮಾರ್ಗದರ್ಶಕರು</string>
+    <string name="search_mentors">ಹೆಸರು, ವಿಷಯ ಅಥವಾ ಗ್ರಾಮದ ಮೂಲಕ ಹುಡುಕಿ...</string>
+    <string name="no_mentors_found">ಹುಡುಕಾಟಕ್ಕೆ ಹೊಂದಿಕೆಯಾಗುವ ಯಾವುದೇ ಮಾರ್ಗದರ್ಶಕರು ಕಂಡುಬಂದಿಲ್ಲ.</string>
+
+    <string name="admin_dashboard">ನಿರ್ವಾಹಕ ಡ್ಯಾಶ್‌ಬೋರ್ಡ್</string>
+    <string name="pending_requests">ಬಾಕಿ ಉಳಿದಿರುವ ವಿನಂತಿಗಳು</string>
+    <string name="approved_mentors">ಅನುಮೋದಿತ ಮಾರ್ಗದರ್ಶಕರು</string>
+    <string name="approve">ಅನುಮೋದಿಸಿ</string>
+    <string name="delete">ಅಳಿಸಿ</string>
+
+    <string name="appreciation_wall">ಮೆಚ್ಚುಗೆಯ ಗೋಡೆ</string>
+    <string name="write_appreciation">ಮೆಚ್ಚುಗೆ ಬರೆಯಿರಿ</string>
+    <string name="sender_name">ನಿಮ್ಮ ಹೆಸರು</string>
+    <string name="mentor_name">ಮಾರ್ಗದರ್ಶಕರ ಹೆಸರು</string>
+    <string name="message">ಸಂದೇಶ</string>
+    <string name="post">ಪೋಸ್ಟ್ ಮಾಡಿ</string>
+    <string name="empty_appreciations">ಗುರುಗಳನ್ನು ಪ್ರಶಂಸಿಸುವಲ್ಲಿ ಮೊದಲಿಗರಾಗಿ!</string>
+</resources>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="StoredSessionsInfoStore">
+    <option name="sessions">
+      <list>
+        <SessionInfoState>
+          <option name="id" value="20260512-190404-ff1d7625-d7f2-4219-9b43-394e011d3afd" />
+          <option name="lastUpdateTimestamp" value="1778592844546" />
+          <option name="responseMode" value="Agent" />
+          <option name="title" value="New Agent Session" />
+          <option name="user" value="guest" />
+        </SessionInfoState>
+        <SessionInfoState>
+          <option name="id" value="20260512-190404-4226ceed-1e50-42d8-97b2-354ef30f9bbd" />
+          <option name="lastUpdateTimestamp" value="1778592844552" />
+          <option name="responseMode" value="Agent" />
+          <option name="title" value="New Agent Session" />
+          <option name="user" value="sp9631850@gmail.com" />
+        </SessionInfoState>
+      </list>
+    </option>
+  </component>
+</project>

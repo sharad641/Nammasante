@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "924112210878",
+    "firebase_url": "https://ticket-aacbc-default-rtdb.firebaseio.com",
+    "project_id": "ticket-aacbc",
+    "storage_bucket": "ticket-aacbc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:924112210878:android:2cbac53c6c79bdbe9747ef",
+        "android_client_info": {
+          "package_name": "com.example.nammasantheledger11"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "924112210878-tr6ssmr1f520m1ttr2r7lc1nn5t48k91.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBwX_L0zXjG-u2xiNUTxp7_eBpM-fvkuMk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "924112210878-tr6ssmr1f520m1ttr2r7lc1nn5t48k91.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
